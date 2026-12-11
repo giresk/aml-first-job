@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Investigate an AML Alert: 5 Steps With a Worked Example | AML First Job</title>
+<meta name="description" content="Learn how to investigate an AML alert in five steps: read it, learn the customer, test the activity, test the explanation, decide. One synthetic worked example.">
+<link rel="canonical" href="https://amlfirstjob.com/blog/investigate-aml-alert/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to investigate an AML alert, step by step">
+<meta property="og:description" content="Learn how to investigate an AML alert in five steps: read it, learn the customer, test the activity, test the explanation, decide. One synthetic worked example.">
+<meta property="og:url" content="https://amlfirstjob.com/blog/investigate-aml-alert/">
+<meta property="og:image" content="https://amlfirstjob.com/aml_first_job_preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to investigate an AML alert, step by step">
+<meta name="twitter:description" content="Learn how to investigate an AML alert in five steps: read it, learn the customer, test the activity, test the explanation, decide. One synthetic worked example.">
+<meta name="twitter:image" content="https://amlfirstjob.com/aml_first_job_preview.png">
+<link rel="icon" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/blog/blog.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to investigate an AML alert, step by step", "description": "Learn how to investigate an AML alert in five steps: read it, learn the customer, test the activity, test the explanation, decide. One synthetic worked example.", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "author": {"@type": "Person", "name": "Gires Kana", "url": "https://www.linkedin.com/in/gireskana"}, "publisher": {"@type": "Organization", "name": "AML First Job", "url": "https://amlfirstjob.com/", "logo": {"@type": "ImageObject", "url": "https://amlfirstjob.com/aml_first_job_preview.png"}}, "mainEntityOfPage": "https://amlfirstjob.com/blog/investigate-aml-alert/", "image": "https://amlfirstjob.com/aml_first_job_preview.png"}</script>
+</head>
+<body>
+<header class="nav"><div class="wrap"><a class="brand" href="/"><img src="/apple-touch-icon.png" alt=""><span>AML First Job</span></a>
+<nav class="nav-links"><a href="/#tiers">Paths</a><a href="/blog/">Blog</a><a class="btn btn-gold" href="/#free">Free case</a></nav></div></header>
+<section class="bhead"><div class="wrap"><span class="label">Do the job</span><h1>How to investigate an AML alert, step by step</h1><p class="lede">An alert is a question from the monitoring system. Here are five steps that answer it with facts, shown on one example.</p>
+<p class="meta">By <b>Gires Kana</b>, founder of AML First Job. He worked on 550+ SAR cases across fiat and crypto. · 11 December 2026</p></div></section>
+<main><article class="article">
+<p class="answer">Work every alert in five steps: read the alert, learn the customer, test the activity, test the explanation, then decide and write it down. Each step answers one question, and the last step gives you the case note.</p>
+<p>An alert is not a verdict. It is a question from the monitoring system: does this activity fit this customer? Your job is to answer that question with facts, in the same order every time. A fixed order stops you from jumping to a conclusion, and it makes your work easy to review.</p>
+<p>This article follows one alert from start to decision. The last step ends in a case note. How to write that note is covered in the previous article, <a href="/blog/case-note-example/">How to write an AML case note a stranger can follow</a>.</p>
+
+<h2>The example alert</h2>
+<p class="synthetic">This case is synthetic. The customer, the numbers and the dates are invented for training.</p>
+<p>Customer B is a freelance graphic designer. Four years ago, at onboarding, Customer B declared an income of 3,000 EUR a month. Over the last twelve months the account received about 3,050 EUR a month on average. On 18 March, a transfer of 24,500 EUR arrived from Brightline Media Ltd, a company in another country. From 19 to 21 March, four transfers left the account to four different private individuals: 6,200, 5,900, 6,100 and 5,700 EUR. The monitoring system raised an alert for a large credit followed by fast outgoing payments.</p>
+
+<h2>The method in five steps</h2>
+<ol>
+<li><b>Read the alert.</b> Find which rule fired and what it looked at. This tells you where to look first.</li>
+<li><b>Learn the customer.</b> Write down the baseline: declared job, expected income, age of the account, and what the account normally does.</li>
+<li><b>Test the activity.</b> Count the transactions. Add the amounts. Compare them with the baseline and note the timing.</li>
+<li><b>Test the explanation.</b> Think of the innocent story that fits. Then check each part of it against the records.</li>
+<li><b>Decide and write it down.</b> Close, ask for more information, or escalate. Record the reason for your decision.</li>
+</ol>
+
+<h2>The same steps on Customer B</h2>
+<ul>
+<li><b>Alert.</b> The rule is a large credit followed by fast outgoing transfers. So you look at money in and money out together.</li>
+<li><b>Customer.</b> A freelance designer with a steady account: about 3,050 EUR a month in, against 3,000 EUR declared.</li>
+<li><b>Activity.</b> The credit of 24,500 EUR is about 8 times the usual monthly level (24,500 divided by 3,050 is 8.03). Four transfers left in three days, 23,900 EUR in total. That is about 98 percent of the credit. The account kept 600 EUR.</li>
+<li><b>Explanation.</b> A designer can win a big project, so test it. Brightline Media Ltd paid this customer twice before, 2,900 and 3,200 EUR, which fits normal work. But the new payment is far larger. Maybe the four people are subcontractors. Then you would expect invoices or earlier payments to them. The history shows none. The pattern matches a pass-through.</li>
+<li><b>Decision.</b> Do not close the alert. Do not call it proven either. Ask the customer for the contract or invoice and the reason for the four payments, and escalate for SAR review.</li>
+</ul>
+
+<h2>The weak note</h2>
+<div class="note bad"><span class="tag">WEAK NOTE</span><div class="body"><p>Large credit from known sender. Customer is a designer, so this is plausible. Closed.</p></div></div>
+<p>This note stops at the first good story. It ignores the four outgoing transfers. It has no numbers and no comparison. The next reader cannot see why the alert was closed, and a reviewer would reopen it.</p>
+
+<h2>The strong note</h2>
+<div class="note good"><span class="tag">STRONG NOTE</span><div class="body">
+<p><b>1. WHO</b>Customer B, retail account holder, four years. Declared occupation: freelance graphic designer. Declared income: 3,000 EUR a month.</p>
+<p><b>2. WHAT</b>On 18 March the account received 24,500 EUR from Brightline Media Ltd, a known sender (two earlier credits of 2,900 and 3,200 EUR). From 19 to 21 March it sent 4 transfers (23,900 EUR in total) to 4 new private individuals. Usual monthly credits over 12 months: about 3,050 EUR.</p>
+<p><b>3. WHY IT MATTERS</b>The credit is about 8 times the usual level. About 98 percent left within three days to new payees. This matches a pass-through pattern. A client payment alone does not explain the outgoing transfers.</p>
+<p><b>4. WHAT I DID</b>Reviewed 12 months of history and the four payees. Found no earlier link between them and the customer. Requested the contract or invoice and the reason for the four payments. Escalated for SAR review. Next step: review the customer's reply.</p>
+</div></div>
+<p>A stranger can read this in thirty seconds. They know the numbers, the comparison, the pattern, the decision and the next step.</p>
+
+<h2>Three traps to avoid</h2>
+<ul>
+<li><b>Stopping at the first good story.</b> A plausible reason is only a reason to test. Check each part of it against the records.</li>
+<li><b>Looking at one side of the money.</b> Check money in and money out. The outgoing side often shows the pattern.</li>
+<li><b>Writing the decision without the reason.</b> Say why you closed or escalated. Reviewers read the reason first.</li>
+</ul>
+<div class="callout"><p><b>Quick test.</b> When you finish, give only your note to a colleague. Ask them to repeat your decision and the reason for it. If they can, you worked the alert well.</p></div>
+
+<h2>What supervisors expect</h2>
+<p>The US bank supervisors' examination manual says staff who research alerts need access to account systems and customer due diligence information. It says investigators should document their conclusions, including any recommendation on whether to file a SAR. It also says banks should document SAR decisions, including the specific reason for filing or not filing.</p>
+<p>Timing matters too. A SAR is due no later than 30 calendar days after the initial detection of facts that may be a basis for filing. If no suspect is identified, the period extends to 60 days. Your own firm sets the internal steps and deadlines, so follow its procedures. The five steps fit inside them.</p>
+<p class="source">Source: FFIEC, <a href="https://bsaaml.ffiec.gov/manual/AssessingComplianceWithBSARegulatoryRequirements/04" rel="noopener">BSA/AML Examination Manual, Suspicious Activity Reporting Overview</a> (sections Managing Alerts, SAR Decision Making and Timing of a SAR Filing), read 11 December 2026.</p>
+</article>
+<section class="subscribe" id="subscribe">
+<div class="wrap">
+<span class="label">Email</span>
+<h2>Get each new article by email</h2>
+<p>One practical AML article a week, sent to your inbox the day it is published. Free. Unsubscribe at any time.</p>
+<script async src="https://eocampaign1.com/form/93eaee2a-eff3-11f1-99da-01709144635e.js" data-form="93eaee2a-eff3-11f1-99da-01709144635e"></script>
+<p class="fine">One practical article a week on AML investigations, case notes and getting your first AML job.</p>
+</div>
+</section>
+
+<section class="next">
+<div class="wrap">
+<span class="label dark">Next step</span>
+<h2>Practise on a realistic alert</h2>
+<p>Reading the method is the first step. Using it is what builds the skill. Work Case 001, an account takeover case with fiat and crypto activity, and run the five steps on it. It is free.</p>
+<div class="row"><a class="btn btn-gold" href="https://gireskana8.gumroad.com/l/hifeqm">Get the free Case 001</a><a class="btn btn-navy" href="https://gireskana8.gumroad.com/l/sufjv">See the Job-Ready Bundle</a></div>
+<p class="more">To learn the whole path into a first AML role, read the book <a href="https://www.amazon.com/stores/author/B0HNTYL3NK/allbooks">Your First AML Job on Amazon</a>.</p>
+</div>
+</section>
+<div class="related"><h3>Keep reading</h3><a href="/blog/case-note-example/">How to write an AML case note a stranger can follow</a></div>
+</main>
+<footer class="foot"><div class="wrap"><span>AML First Job · Practical Investigation Training</span> <span>amlfirstjob.com · gires@amlfirstjob.com</span></div></footer>
+</body>
+</html>
