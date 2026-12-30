@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Account Takeover Red Flags in Fiat and Crypto: A Checklist | AML First Job</title>
+<meta name="description" content="Learn the account takeover red flags to check in bank and crypto accounts, with one synthetic case and a weak narrative beside a strong one.">
+<link rel="canonical" href="https://amlfirstjob.com/blog/account-takeover-red-flags/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Account takeover red flags in fiat and crypto">
+<meta property="og:description" content="Learn the account takeover red flags to check in bank and crypto accounts, with one synthetic case and a weak narrative beside a strong one.">
+<meta property="og:url" content="https://amlfirstjob.com/blog/account-takeover-red-flags/">
+<meta property="og:image" content="https://amlfirstjob.com/aml_first_job_preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Account takeover red flags in fiat and crypto">
+<meta name="twitter:description" content="Learn the account takeover red flags to check in bank and crypto accounts, with one synthetic case and a weak narrative beside a strong one.">
+<meta name="twitter:image" content="https://amlfirstjob.com/aml_first_job_preview.png">
+<link rel="icon" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/blog/blog.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Account takeover red flags in fiat and crypto: a checklist for analysts", "description": "Learn the account takeover red flags to check in bank and crypto accounts, with one synthetic case and a weak narrative beside a strong one.", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "author": {"@type": "Person", "name": "Gires Kana", "url": "https://www.linkedin.com/in/gireskana"}, "publisher": {"@type": "Organization", "name": "AML First Job", "url": "https://amlfirstjob.com/", "logo": {"@type": "ImageObject", "url": "https://amlfirstjob.com/aml_first_job_preview.png"}}, "mainEntityOfPage": "https://amlfirstjob.com/blog/account-takeover-red-flags/", "image": "https://amlfirstjob.com/aml_first_job_preview.png"}</script>
+</head>
+<body>
+<header class="nav"><div class="wrap"><a class="brand" href="/"><img src="/apple-touch-icon.png" alt=""><span>AML First Job</span></a>
+<nav class="nav-links"><a href="/#tiers">Paths</a><a href="/blog/">Blog</a><a class="btn btn-gold" href="/#free">Free case</a></nav></div></header>
+<section class="bhead"><div class="wrap"><span class="label">Do the job</span><h1>Account takeover red flags in fiat and crypto: a checklist for analysts</h1><p class="lede">An account takeover alert looks like a normal customer who suddenly behaves very differently. Here is how to check it, shown on one synthetic case.</p>
+<p class="meta">By <b>Gires Kana</b>, founder of AML First Job. He worked on 550+ SAR cases across fiat and crypto. · 30 December 2026</p></div></section>
+<main><article class="article">
+<p class="answer">An account takeover happens when a criminal gains control of a real customer's account and uses it to take the customer's money. Check the profile changes first (password, phone, email, new payee), then check how fast the money left and whether the channels match the customer's normal habits.</p>
+<p>The victim in these cases is the customer, not the bank. FinCEN published an advisory on account takeover activity on 19 December 2011, and it is still on the FinCEN website. It says the goal of the intruder is to take the funds of the targeted customer. The data shows why you will meet these alerts. In its trend analysis of identity-related reports for 2019 to 2025, FinCEN calls account takeover the fastest growing typology. It counts about 237,000 BSA reports in 2025, worth about 25.14 billion USD.</p>
+<p>This article uses a US bank account as the example, because the FinCEN guidance is American. Then it shows how the same logic works for a crypto account. If you want the full alert method first, read <a href="/blog/investigate-aml-alert/">How to investigate an AML alert, step by step</a>.</p>
+
+<h2>The example case</h2>
+<p class="synthetic">This case is synthetic. The customer, the numbers and the times are invented for training.</p>
+<p>Customer D is an employee with a personal account that is five years old. Over the last six months, the account sent an average of 3,150 USD a month. The largest single debit was 1,200 USD, for rent. The account had no wire in the last 12 months and no ATM withdrawal above 200 USD. Before the activity below, the balance was 14,200 USD.</p>
+<p>On one morning, this happened:</p>
+<ul>
+<li><b>07:48.</b> A password reset from a new device, with an IP address in another country.</li>
+<li><b>07:55.</b> The phone number and the email address were changed.</li>
+<li><b>08:10.</b> A new payee was added.</li>
+<li><b>08:14.</b> A wire of 9,500 USD went to the new payee at another bank.</li>
+<li><b>08:40.</b> An ACH transfer of 1,900 USD went to a new external account.</li>
+<li><b>09:30 and 09:46.</b> Two ATM cash withdrawals of 800 USD each, in two cities about 250 miles apart.</li>
+<li><b>10:05.</b> The customer called the bank and said they had made none of these changes or payments.</li>
+</ul>
+<p>The total that left the account is 13,000 USD. That is about 92 percent of the opening balance and about four times the usual monthly outflow. The wire alone is about eight times the largest debit of the last six months.</p>
+
+<h2>The red flags to check</h2>
+<p>The FinCEN advisory says an institution may see irregularities in a customer's normal activity. It gives four examples: unusual ATM activity, clustered ACH transactions in different geographic areas, sudden wire transfers, and changes to customer and account profiles. All four appear in the example case. The advisory is short, and it does not give a longer checklist. Use these four as your base and add your own judgment.</p>
+<p>One sign alone is a reason to look closer, not proof. A customer can change a phone number and travel. Several signs inside one hour are a different picture.</p>
+
+<h2>The method in five steps</h2>
+<ol>
+<li><b>Start with the profile changes.</b> List every change to the password, device, phone number, email, address and payees. Note the time of each one. Changes just before money moves are the strongest sign.</li>
+<li><b>Build the normal pattern.</b> Look at the last six to twelve months. Note the usual amounts, the usual channels and the usual places. Then compare the day of the alert with that pattern.</li>
+<li><b>Follow the money out.</b> List each transfer in time order: amount, channel and destination. Check how much of the balance left, and how fast.</li>
+<li><b>Ask the customer on a trusted channel.</b> Use the phone number you already had on file, not the new one. Do not use the contact details that changed that morning.</li>
+<li><b>Decide and write.</b> Say whether you think the customer or an intruder made the changes, and give the reasons. Then write the narrative with facts, times and amounts.</li>
+</ol>
+
+<h2>The same logic in crypto</h2>
+<p>The FinCEN advisory is about bank accounts. For a crypto account at an exchange or a wallet service, apply the same idea: first the changes, then the movement. Typical signs are a password or two-factor reset on a new device, a new withdrawal address added soon after, and a large part of the balance sent out at once. Another sign is a quick swap into a different asset before the withdrawal. These signs come from analyst practice, not from the advisory. When funds leave, trace the destination address and ask where it leads. If you want to learn that step, start with the book Follow the Coins.</p>
+
+<h2>The weak narrative</h2>
+<div class="note bad"><span class="tag">WEAK NARRATIVE</span><div class="body"><p>Customer account showed suspicious activity. A large wire and ATM withdrawals happened. Looks like fraud. Account closed.</p></div></div>
+<p>This text has no times, no amounts and no reason. It does not say what was unusual for this customer. It also does not use the term that FinCEN asks for.</p>
+
+<h2>The strong narrative</h2>
+<div class="note good"><span class="tag">STRONG NARRATIVE</span><div class="body">
+<p><b>Introduction</b>The bank files this SAR to report account takeover fraud on the personal account of Customer D. There are no earlier SARs on this customer. Internal case number: SYN-005. Red flags: profile changes followed within two hours by a wire, an ACH transfer and two ATM withdrawals, none of which fit the account history.</p>
+<p><b>Body</b>Customer D has held a personal account for five years. Over the last six months the account sent an average of 3,150 USD a month, with a largest single debit of 1,200 USD. It had no wire in 12 months and no ATM withdrawal above 200 USD. On the day of the activity, the balance was 14,200 USD. At 07:48, a password reset came from a new device with an IP address in another country. At 07:55, the phone number and email address were changed. At 08:10, a new payee was added. At 08:14, a wire of 9,500 USD was sent to that payee at another bank. At 08:40, an ACH transfer of 1,900 USD went to a new external account. At 09:30 and 09:46, two ATM withdrawals of 800 USD each took place in two cities about 250 miles apart. The total is 13,000 USD, about 92 percent of the opening balance and about four times the monthly average. At 10:05, the customer called the bank and said they had made none of the changes or payments.</p>
+<p><b>Conclusion</b>The bank put a hold on the account, reset the access details and issued a new card. The bank asked the receiving bank to return the wire. The bank holds the login records, the device data and the transaction records, and will give them to law enforcement on request.</p>
+</div></div>
+<p>Notice what the strong version does. It starts with the term "account takeover fraud", which FinCEN asks filers to use in the narrative. It lists every event with a time and an amount. It compares the day with the normal pattern. It also records how the customer reported the problem.</p>
+
+<h2>Three traps to avoid</h2>
+<ul>
+<li><b>Looking only at the money.</b> The profile changes tell you who is in control. Check them first.</li>
+<li><b>Trusting the new contact details.</b> An intruder who changes the phone number will answer your call. Use the contact details from before the change.</li>
+<li><b>Leaving out the times.</b> In these cases, minutes matter. The order of events is the main proof.</li>
+</ul>
+<div class="callout"><p><b>Quick test.</b> Can a colleague who has not seen the case draw the timeline from your narrative alone? If not, add the missing times and amounts.</p></div>
+<p class="source">Sources: FinCEN, <a href="https://www.fincen.gov/system/files/advisory/FIN-2011-A016.pdf" rel="noopener">Advisory FIN-2011-A016, Account Takeover Activity</a> (19 December 2011), read 28 December 2026. FinCEN, <a href="https://www.fincen.gov/sites/default/files/100/FTA-Fraud-Dominates-Threat-Landscape.pdf" rel="noopener">Financial Trend Analysis: Identity-Related Suspicious Activity Trends in Bank Secrecy Act Data between 2019 and 2025</a>, read 28 December 2026.</p>
+</article>
+<section class="subscribe" id="subscribe">
+<div class="wrap">
+<span class="label">Email</span>
+<h2>Get each new article by email</h2>
+<p>One practical AML article a week, sent to your inbox the day it is published. Free. Unsubscribe at any time.</p>
+<script async src="https://eocampaign1.com/form/93eaee2a-eff3-11f1-99da-01709144635e.js" data-form="93eaee2a-eff3-11f1-99da-01709144635e"></script>
+<p class="fine">One practical article a week on AML investigations, case notes and getting your first AML job.</p>
+</div>
+</section>
+
+<section class="next">
+<div class="wrap">
+<span class="label dark">Next step</span>
+<h2>Work a full account takeover case</h2>
+<p>Reading the checklist is the first step. Working a case is what builds the skill. Case 001 is an account takeover case with fiat and crypto activity. It is free. When you want to compare your work, the Job-Ready Bundle has 6 cases, and each one comes with a full model answer.</p>
+<div class="row"><a class="btn btn-gold" href="https://gireskana8.gumroad.com/l/hifeqm">Get the free Case 001</a><a class="btn btn-navy" href="https://gireskana8.gumroad.com/l/sufjv">See the Job-Ready Bundle</a></div>
+<p class="more">To learn how to follow funds on the blockchain, read the book <a href="https://www.amazon.com/dp/B0HPFQDY7F">Follow the Coins on Amazon</a>.</p>
+</div>
+</section>
+<div class="related"><h3>Keep reading</h3><a style="display:block;margin-bottom:.5rem" href="/blog/sar-narrative-example/">SAR narrative example for beginners</a><a style="display:block" href="/blog/investigate-aml-alert/">How to investigate an AML alert, step by step</a></div>
+</main>
+<footer class="foot"><div class="wrap"><span>AML First Job · Practical Investigation Training</span> <span>amlfirstjob.com · gires@amlfirstjob.com</span></div></footer>
+</body>
+</html>
